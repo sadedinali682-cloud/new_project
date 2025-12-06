@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games - GameLearn</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .games-hero {
+            margin-top: 80px;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .games-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .games-container {
+            padding: 3rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .game-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            transition: transform 0.3s;
+        }
+
+        .game-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .game-content {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 2rem;
+        }
+
+        .game-thumbnail {
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+        }
+
+        .game-info {
+            padding: 2rem;
+        }
+
+        .game-tags {
+            display: flex;
+            gap: 0.5rem;
+            margin: 1rem 0;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            padding: 0.3rem 0.8rem;
+            background: var(--light);
+            border-radius: 15px;
+            font-size: 0.85rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .game-stats {
+            display: flex;
+            gap: 2rem;
+            margin: 1rem 0;
+            color: #666;
+        }
+
+        .play-btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .game-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎮 GameLearn</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="blog.html" class="active">Games</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="btn-login">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="games-hero">
+        <h1>Educational Games</h1>
+        <p>Learn while you play</p>
+    </section>
+
+    <section class="games-container">
+        <div class="game-card">
+            <div class="game-content">
+                <div class="game-thumbnail" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    💻
+                </div>
+                <div class="game-info">
+                    <h2>Code Combat Arena</h2>
+                    <p>Battle other players by writing the best code! Solve programming challenges in real-time and climb the leaderboard.</p>
+                    <div class="game-tags">
+                        <span class="tag">Programming</span>
+                        <span class="tag">Multiplayer</span>
+                        <span class="tag">Strategy</span>
+                    </div>
+                    <div class="game-stats">
+                        <span>⭐ 4.9</span>
+                        <span>👥 25k players</span>
+                        <span>🎯 Difficulty: Medium</span>
+                    </div>
+                    <a href="#" class="play-btn">Play Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-content">
+                <div class="game-thumbnail" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    🧮
+                </div>
+                <div class="game-info">
+                    <h2>Math Dungeon</h2>
+                    <p>Explore dungeons and defeat monsters using your math skills. Each level gets progressively harder!</p>
+                    <div class="game-tags">
+                        <span class="tag">Mathematics</span>
+                        <span class="tag">Adventure</span>
+                        <span class="tag">Single Player</span>
+                    </div>
+                    <div class="game-stats">
+                        <span>⭐ 4.8</span>
+                        <span>👥 18k players</span>
+                        <span>🎯 Difficulty: Easy</span>
+                    </div>
+                    <a href="#" class="play-btn">Play Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-content">
+                <div class="game-thumbnail" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    🔬
+                </div>
+                <div class="game-info">
+                    <h2>Science Lab Simulator</h2>
+                    <p>Conduct virtual experiments safely! Mix chemicals, observe reactions, and discover scientific principles.</p>
+                    <div class="game-tags">
+                        <span class="tag">Science</span>
+                        <span class="tag">Simulation</span>
+                        <span class="tag">Educational</span>
+                    </div>
+                    <div class="game-stats">
+                        <span>⭐ 4.7</span>
+                        <span>👥 15k players</span>
+                        <span>🎯 Difficulty: Medium</span>
+                    </div>
+                    <a href="#" class="play-btn">Play Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-content">
+                <div class="game-thumbnail" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    🌍
+                </div>
+                <div class="game-info">
+                    <h2>Geography Quest</h2>
+                    <p>Travel the world and test your geography knowledge. Identify countries, capitals, and landmarks!</p>
+                    <div class="game-tags">
+                        <span class="tag">Geography</span>
+                        <span class="tag">Quiz</span>
+                        <span class="tag">Multiplayer</span>
+                    </div>
+                    <div class="game-stats">
+                        <span>⭐ 4.6</span>
+                        <span>👥 22k players</span>
+                        <span>🎯 Difficulty: Easy</span>
+                    </div>
+                    <a href="#" class="play-btn">Play Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-content">
+                <div class="game-thumbnail" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    📚
+                </div>
+                <div class="game-info">
+                    <h2>Word Wizard</h2>
+                    <p>Expand your vocabulary and spelling skills through magical word challenges and puzzles.</p>
+                    <div class="game-tags">
+                        <span class="tag">Language</span>
+                        <span class="tag">Puzzle</span>
+                        <span class="tag">Single Player</span>
+                    </div>
+                    <div class="game-stats">
+                        <span>⭐ 4.9</span>
+                        <span>👥 30k players</span>
+                        <span>🎯 Difficulty: Easy</span>
+                    </div>
+                    <a href="#" class="play-btn">Play Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🎮 GameLearn</h3>
+                <p>Transforming education through gaming</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="course.html">Courses</a></li>
+                    <li><a href="blog.html">Games</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">🐦</a>
+                    <a href="#">📷</a>
+                    <a href="#">💼</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 GameLearn. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

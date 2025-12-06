@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - GameLearn</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .courses-hero {
+            margin-top: 80px;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .courses-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .filter-section {
+            padding: 2rem;
+            background: var(--light);
+            text-align: center;
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.8rem 1.5rem;
+            border: 2px solid var(--primary);
+            background: white;
+            color: var(--primary);
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .courses-container {
+            padding: 3rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .course-detail {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .course-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+        }
+
+        .course-level {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .level-beginner {
+            background: #d1fae5;
+            color: #065f46;
+        }
+
+        .level-intermediate {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .level-advanced {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        .course-modules {
+            margin-top: 1rem;
+        }
+
+        .module {
+            background: var(--light);
+            padding: 1rem;
+            margin: 0.5rem 0;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .module-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .module-icon {
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎮 GameLearn</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="course.html" class="active">Courses</a></li>
+                <li><a href="blog.html">Games</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="btn-login">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="courses-hero">
+        <h1>Explore Our Courses</h1>
+        <p>Choose your learning adventure</p>
+    </section>
+
+    <section class="filter-section">
+        <div class="filter-buttons">
+            <button class="filter-btn active">All Courses</button>
+            <button class="filter-btn">Programming</button>
+            <button class="filter-btn">Mathematics</button>
+            <button class="filter-btn">Science</button>
+            <button class="filter-btn">Languages</button>
+        </div>
+    </section>
+
+    <section class="courses-container">
+        <div class="course-detail">
+            <div class="course-header">
+                <div>
+                    <h2>🎯 Coding Quest: JavaScript Adventure</h2>
+                    <p>⭐ 4.8 (2,345 reviews) | 👥 12,500 students</p>
+                </div>
+                <span class="course-level level-beginner">Beginner</span>
+            </div>
+            <p>Embark on an epic journey to master JavaScript through interactive challenges and real-world projects.</p>
+            <div class="course-modules">
+                <h3>Course Modules:</h3>
+                <div class="module">
+                    <div class="module-info">
+                        <span class="module-icon">📝</span>
+                        <span>Introduction to JavaScript</span>
+                    </div>
+                    <span>45 min</span>
+                </div>
+                <div class="module">
+                    <div class="module-info">
+                        <span class="module-icon">🎮</span>
+                        <span>Variables & Data Types Game</span>
+                    </div>
+                    <span>60 min</span>
+                </div>
+                <div class="module">
+                    <div class="module-info">
+                        <span class="module-icon">⚔️</span>
+                        <span>Functions Battle Arena</span>
+                    </div>
+                    <span>90 min</span>
+                </div>
+            </div>
+            <a href="signup.html" class="btn btn-primary" style="margin-top: 1rem;">Enroll Now</a>
+        </div>
+
+        <div class="course-detail">
+            <div class="course-header">
+                <div>
+                    <h2>🧮 Math Warriors: Algebra Edition</h2>
+                    <p>⭐ 4.9 (1,890 reviews) | 👥 8,300 students</p>
+                </div>
+                <span class="course-level level-intermediate">Intermediate</span>
+            </div>
+            <p>Conquer algebra through strategic battles and puzzle-solving adventures.</p>
+            <div class="course-modules">
+                <h3>Course Modules:</h3>
+                <div class="module">
+                    <div class="module-info">
+                        <span class="module-icon">🗡️</span>
+                        <span>Linear Equations Quest</span>
+                    </div>
+                    <span>75 min</span>
+                </div>
+                <div class="module">
+                    <div class="module-info">
+                        <span class="module-icon">🛡️</span>
+                        <span>Quadratic Formula Defense</span>
+                    </div>
+                    <span>90 min</span>
+                </div>
+            </div>
+            <a href="signup.html" class="btn btn-primary" style="margin-top: 1rem;">Enroll Now</a>
+        </div>
+
+        <div class="course-detail">
+            <div class="course-header">
+                <div>
+                    <h2>🔬 Science Explorer: Chemistry Lab</h2>
+                    <p>⭐ 4.7 (1,234 reviews) | 👥 6,700 students</p>
+                </div>
+                <span class="course-level level-advanced">Advanced</span>
+            </div>
+            <p>Conduct virtual experiments and discover the wonders of chemistry in a safe, interactive environment.</p>
+            <div class="course-modules">
+                <h3>Course Modules:</h3>
+                <div class="module">
+                    <div class="module-info">
+                        <span class="module-icon">⚗️</span>
+                        <span>Periodic Table Challenge</span>
+                    </div>
+                    <span>60 min</span>
+                </div>
+                <div class="module">
+                    <div class="module-info">
+                        <span class="module-icon">🧪</span>
+                        <span>Chemical Reactions Simulator</span>
+                    </div>
+                    <span>120 min</span>
+                </div>
+            </div>
+            <a href="signup.html" class="btn btn-primary" style="margin-top: 1rem;">Enroll Now</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🎮 GameLearn</h3>
+                <p>Transforming education through gaming</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="course.html">Courses</a></li>
+                    <li><a href="blog.html">Games</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">🐦</a>
+                    <a href="#">📷</a>
+                    <a href="#">💼</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 GameLearn. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
